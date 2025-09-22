@@ -29,8 +29,19 @@ export default {
         'card': '0px 4px 16px hsla(240, 10%, 10%, 0.08)',
       },
       animation: {
-        'spin-slow': 'spin 3s linear infinite',
-      }
+        'fade-in': 'fadeIn 300ms cubic-bezier(0.25, 0.8, 0.25, 1)',
+        'slide-up': 'slideUp 300ms cubic-bezier(0.25, 0.8, 0.25, 1)',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+      },
     },
   },
   plugins: [],
